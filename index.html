@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Portafolio profesional de Hugo Montero Bravo — Desarrollador de software especializado en Java, .NET, PHP, Python e Inteligencia Artificial." />
+  <meta name="keywords" content="Hugo Montero, desarrollador, portafolio, Java, .NET, Laravel, Python, web developer, Puebla, México" />
+  <meta name="author" content="Hugo Montero Bravo" />
+  <meta property="og:title" content="Hugo Montero Bravo | Desarrollador de Software" />
+  <meta property="og:description" content="Portafolio profesional — Desarrollo web, IA y sistemas empresariales" />
+  <meta property="og:type" content="website" />
+  <meta name="robots" content="index, follow" />
+  <title>Hugo Montero Bravo | Desarrollador de Software</title>
+
+  <!-- Google Fonts: Syne (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- AOS – Animate On Scroll -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       NAVBAR FIJO
+  ============================================================ -->
+  <nav id="navbar" class="navbar navbar-expand-lg fixed-top" role="navigation" aria-label="Navegación principal">
+    <div class="container">
+
+      <!-- Logo / Marca -->
+      <a id="logoBrand" class="navbar-brand logo-brand" href="#hero" role="button" tabindex="0" title="HM — Hugo Montero" aria-label="Inicio">
+        <span class="logo-bracket">&lt;</span>HM<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <!-- Toggler Mobile -->
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navMenu"
+              aria-controls="navMenu" aria-expanded="false"
+              aria-label="Abrir menú de navegación">
+        <span class="toggler-icon"></span>
+        <span class="toggler-icon"></span>
+        <span class="toggler-icon"></span>
+      </button>
+
+      <!-- Links -->
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#formacion">Formación</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certificaciones">Certificaciones</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="nav-link btn-nav-contact" href="#contacto">Contacto</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav><!-- /NAVBAR -->
+
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section id="hero" class="hero-section" aria-label="Presentación principal">
+
+    <!-- Fondo decorativo con partículas/grid -->
+    <div class="hero-bg-grid" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow--left" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow--right" aria-hidden="true"></div>
+
+    <div class="container hero-container">
+
+      <!-- Marca grande (watermark) -->
+      <div class="brand-mark" aria-hidden="true">HM</div>
+
+      <!-- Columna texto -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Disponible para proyectos
+        </div>
+
+        <h1 class="hero-name">
+          Hugo<br />
+          <span class="hero-name--accent">Montero</span><br />
+          <span class="hero-name--light">Bravo</span>
+        </h1>
+
+        <p class="hero-title">
+          <span class="typed-wrapper">
+            <span id="typed-text"></span><span class="typed-cursor">|</span>
+          </span>
+        </p>
+
+        <p class="hero-tagline">
+          Construyo software que resuelve problemas reales —<br class="d-none d-md-block" />
+          con código limpio, diseño moderno e inteligencia artificial.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#proyectos" class="btn btn-primary-custom">
+            <i class="fa-solid fa-code me-2" aria-hidden="true"></i>Ver proyectos
+          </a>
+          <a href="cv/Hugo_Montero_CV.pdf" class="btn btn-outline-custom" download aria-label="Descargar CV de Hugo Montero">
+            <i class="fa-solid fa-file-arrow-down me-2" aria-hidden="true"></i>Descargar CV
+          </a>
+        </div>
+
+        <!-- Social Links -->
+        <div class="hero-social" aria-label="Redes sociales">
+          <a href="https://www.linkedin.com/in/hugo-montero-bravo" target="_blank" rel="noopener noreferrer"
+             aria-label="LinkedIn de Hugo Montero">
+            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer"
+             aria-label="GitHub de Hugo Montero">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+          </a>
+          <a href="mailto:monterobravoh@gmail.com" aria-label="Enviar correo a Hugo Montero">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Columna foto -->
+      <div class="hero-photo-wrapper">
+        <div class="hero-photo-ring" aria-hidden="true"></div>
+        <div class="hero-photo-ring hero-photo-ring--2" aria-hidden="true"></div>
+        <div class="hero-photo-placeholder" aria-label="Foto profesional de Hugo Montero">
+          <img id="heroPhoto" src="img/foto1.jpg" alt="Foto profesional de Hugo Montero" style="width:100%;height:100%;object-fit:cover;display:block;" />
+          <div class="photo-initials" aria-hidden="true">HM</div>
+        </div>
+        <!-- Chips flotantes -->
+        <div class="hero-chip hero-chip--top" aria-hidden="true">
+          <i class="fa-brands fa-java"></i> Java
+        </div>
+        <div class="hero-chip hero-chip--bottom" aria-hidden="true">
+          <i class="fa-brands fa-python"></i> Python
+        </div>
+        <div class="hero-chip hero-chip--right" aria-hidden="true">
+          <i class="fa-solid fa-brain"></i> IA
+        </div>
+      </div>
+
+    </div><!-- /hero-container -->
+
+    <!-- Scroll indicator -->
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <div class="scroll-mouse">
+        <div class="scroll-dot"></div>
+      </div>
+    </div>
+
+  </section><!-- /HERO -->
+
+
+  <!-- ============================================================
+       SOBRE MÍ
+  ============================================================ -->
+  <section id="sobre-mi" class="section-padded" aria-labelledby="sobre-mi-title">
+    <div class="container">
+
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">01. Who I Am</span>
+        <h2 id="sobre-mi-title" class="section-title">Sobre mí</h2>
+      </div>
+
+      <div class="about-grid">
+
+        <!-- Texto -->
+        <div class="about-text" data-aos="fade-right" data-aos-delay="100">
+          <p class="about-intro">
+            Soy <strong>Hugo Montero Bravo</strong>, estudiante de programación apasionado
+            por crear soluciones digitales que marcan la diferencia. Me especializo en
+            desarrollo web full-stack, sistemas empresariales e inteligencia artificial.
+          </p>
+          <p>
+            Mi enfoque combina fundamentos sólidos de ingeniería de software con un ojo
+            crítico para el diseño de experiencias de usuario. Actualmente desarrollo
+            módulos ERP con <strong>ASP.NET Core / Razor Pages</strong>, integrando
+            patrones como MVC, DTOs y validaciones en múltiples capas.
+          </p>
+          <p>
+            Cuando no estoy programando, exploro proyectos de IA con LLaMA y el
+            ecosistema open-source, automatizo flujos de trabajo y aprendo sobre
+            arquitecturas de software escalables.
+          </p>
+
+          <!-- Info cards -->
+          <div class="about-info-cards">
+            <div class="info-card">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <span>Puebla, México</span>
+            </div>
+            <div class="info-card">
+              <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+              <span>Ing. en Sistemas</span>
+            </div>
+            <div class="info-card">
+              <i class="fa-solid fa-language" aria-hidden="true"></i>
+              <span>Español · Inglés técnico</span>
+            </div>
+            <div class="info-card">
+              <i class="fa-solid fa-rocket" aria-hidden="true"></i>
+              <span>Open to work</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stats / Highlights -->
+        <div class="about-stats" data-aos="fade-left" data-aos-delay="200">
+          <div class="stat-card">
+            <span class="stat-number" data-target="5">0</span>
+            <span class="stat-label">Proyectos completados</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="3">0</span>
+            <span class="stat-label">Certificaciones</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="7">0</span>
+            <span class="stat-label">Tecnologías dominadas</span>
+          </div>
+          <div class="stat-card stat-card--wide">
+            <i class="fa-solid fa-fire-flame-curved stat-icon" aria-hidden="true"></i>
+            <span class="stat-label">Aprendizaje continuo & autodidacta</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section><!-- /SOBRE MÍ -->
+
+  <!-- ============================================================
+       PERFIL (Resumen profesional)
+  ============================================================ -->
+  <section id="perfil" class="section-padded section-dark" aria-labelledby="perfil-title">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">01b. Profile</span>
+        <h2 id="perfil-title" class="section-title">Perfil profesional</h2>
+      </div>
+
+      <div class="profile-grid" data-aos="fade-up" data-aos-delay="100">
+        <div class="profile-card">
+          <div class="profile-media">
+            <div class="profile-photo">
+              <img src="img/foto1.jpg" alt="Foto de Hugo Montero" onerror="this.style.display='none'" />
+              <div class="profile-initials">HM</div>
+            </div>
+            <div class="profile-header">
+              <h3>Desarrollador de Software Junior</h3>
+              <p class="profile-line">Apasionado por la tecnología y la innovación</p>
+            </div>
+          </div>
+
+          <div class="profile-bio">
+            <p class="profile-bio-short">Soy estudiante de programación con una sólida base técnica en desarrollo web y de software, con experiencia práctica construyendo sistemas reales desde cero.</p>
+            <p class="profile-bio-full d-none">Me caracterizo por mi capacidad para aprender rápidamente nuevas tecnologías y por mi enfoque orientado a resultados, habiendo desarrollado proyectos funcionales que van desde sistemas de gestión empresarial hasta interfaces web animadas e interactivas.</p>
+            <button class="btn btn-outline-custom profile-readmore" aria-expanded="false">Leer más</button>
+          </div>
+        </div>
+
+        <div class="profile-details">
+          <div class="profile-section-block">
+            <h4>🛠️ Habilidades Técnicas</h4>
+            <div class="skills-list">
+              <span class="skill-chip">Java</span>
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">PHP</span>
+              <span class="skill-chip">JavaScript</span>
+              <span class="skill-chip">HTML5</span>
+              <span class="skill-chip">CSS3</span>
+              <span class="skill-chip">SQL</span>
+              <span class="skill-chip">Laravel</span>
+              <span class="skill-chip">.NET / C#</span>
+              <span class="skill-chip">Bootstrap</span>
+            </div>
+          </div>
+
+          <div class="profile-section-block">
+            <h4>🤝 Habilidades Blandas</h4>
+            <ul class="soft-skills">
+              <li>Pensamiento analítico</li>
+              <li>Aprendizaje autónomo</li>
+              <li>Atención al detalle</li>
+              <li>Comunicación efectiva</li>
+              <li>Trabajo en equipo</li>
+            </ul>
+          </div>
+
+          <div class="profile-section-block">
+            <h4>🚀 Proyectos Destacados</h4>
+            <ul class="project-highlights">
+              <li><strong>Sistema de Gestión de Empleados</strong> — PHP</li>
+              <li><strong>Sistema de Ventas</strong> — .NET / C#</li>
+              <li><strong>Carta Web Interactiva</strong> — HTML5 / CSS3 / JS</li>
+            </ul>
+          </div>
+
+          <div class="profile-section-block">
+            <h4>🎯 Perfil (una línea)</h4>
+            <p class="one-line">Desarrollador de software en formación, con experiencia real en proyectos web y de escritorio, apasionado por la inteligencia artificial y el desarrollo de soluciones tecnológicas que generan impacto.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section><!-- /PERFIL -->
+
+
+  <!-- ============================================================
+       HABILIDADES TÉCNICAS
+  ============================================================ -->
+  <section id="habilidades" class="section-padded section-dark" aria-labelledby="habilidades-title">
+    <div class="container">
+
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">02. Tech Stack</span>
+        <h2 id="habilidades-title" class="section-title">Habilidades técnicas</h2>
+      </div>
+
+      <div class="skills-layout">
+
+        <!-- Barras de progreso -->
+        <div class="skills-bars" data-aos="fade-right" data-aos-delay="100">
+          <h3 class="skills-group-title">Lenguajes & Frameworks</h3>
+
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span><i class="fa-brands fa-java me-2" aria-hidden="true"></i>Java</span>
+              <span class="skill-pct">75%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+              <div class="skill-fill" data-width="75"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span><i class="fa-brands fa-html5 me-2" aria-hidden="true"></i>HTML5 / CSS3</span>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+              <div class="skill-fill" data-width="88"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span><i class="fa-brands fa-js me-2" aria-hidden="true"></i>JavaScript ES6+</span>
+              <span class="skill-pct">78%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100">
+              <div class="skill-fill" data-width="78"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span><i class="fa-brands fa-php me-2" aria-hidden="true"></i>PHP / Laravel</span>
+              <span class="skill-pct">72%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100">
+              <div class="skill-fill" data-width="72"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span><i class="fa-brands fa-python me-2" aria-hidden="true"></i>Python</span>
+              <span class="skill-pct">70%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+              <div class="skill-fill" data-width="70"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span><i class="fa-solid fa-gem me-2" aria-hidden="true"></i>C# / .NET 10</span>
+              <span class="skill-pct">65%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+              <div class="skill-fill" data-width="65"></div>
+            </div>
+          </div>
+
+        </div><!-- /skills-bars -->
+
+        <!-- Tech Tags -->
+        <div class="skills-tags-area" data-aos="fade-left" data-aos-delay="200">
+          <h3 class="skills-group-title">Herramientas & Tecnologías</h3>
+          <div class="tech-tags">
+            <span class="tech-tag"><i class="fa-brands fa-bootstrap" aria-hidden="true"></i> Bootstrap</span>
+            <span class="tech-tag"><i class="fa-solid fa-database" aria-hidden="true"></i> SQL Server</span>
+            <span class="tech-tag"><i class="fa-brands fa-git-alt" aria-hidden="true"></i> Git / GitHub</span>
+            <span class="tech-tag"><i class="fa-solid fa-server" aria-hidden="true"></i> ASP.NET Core</span>
+            <span class="tech-tag"><i class="fa-solid fa-cube" aria-hidden="true"></i> Razor Pages</span>
+            <span class="tech-tag"><i class="fa-solid fa-brain" aria-hidden="true"></i> LLaMA / IA</span>
+            <span class="tech-tag"><i class="fa-solid fa-wind" aria-hidden="true"></i> Tailwind CSS</span>
+            <span class="tech-tag"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> MVC Pattern</span>
+            <span class="tech-tag"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> DTOs / SOLID</span>
+            <span class="tech-tag"><i class="fa-solid fa-infinity" aria-hidden="true"></i> AJAX / Fetch API</span>
+            <span class="tech-tag"><i class="fa-brands fa-docker" aria-hidden="true"></i> Docker (básico)</span>
+            <span class="tech-tag"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> ERP Systems</span>
+          </div>
+
+          <!-- Categorías de interés -->
+          <h3 class="skills-group-title mt-5">Áreas de interés</h3>
+          <div class="interest-cards">
+            <div class="interest-card">
+              <i class="fa-solid fa-globe" aria-hidden="true"></i>
+              <span>Desarrollo Web</span>
+            </div>
+            <div class="interest-card">
+              <i class="fa-solid fa-robot" aria-hidden="true"></i>
+              <span>Inteligencia Artificial</span>
+            </div>
+            <div class="interest-card">
+              <i class="fa-solid fa-desktop" aria-hidden="true"></i>
+              <span>Sistemas de escritorio</span>
+            </div>
+            <div class="interest-card">
+              <i class="fa-solid fa-gears" aria-hidden="true"></i>
+              <span>Automatización</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section><!-- /HABILIDADES -->
+
+
+  <!-- ============================================================
+       SERVICIOS
+  ============================================================ -->
+  <section id="servicios" class="section-padded" aria-labelledby="servicios-title">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">02b. Services</span>
+        <h2 id="servicios-title" class="section-title">Servicios</h2>
+      </div>
+
+      <div class="services-grid" data-aos="fade-up" data-aos-delay="100">
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+          <h3>Desarrollo Web</h3>
+          <p>Aplicaciones web modernas y accesibles: front-end responsive y back-end robusto.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-database"></i></div>
+          <h3>Sistemas Empresariales</h3>
+          <p>Diseño e implementación de módulos ERP, integraciones y automatizaciones.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-robot"></i></div>
+          <h3>IA & Automatización</h3>
+          <p>Prototipos y pipelines con modelos de lenguaje y soluciones de IA aplicadas.</p>
+        </div>
+      </div>
+    </div>
+  </section><!-- /SERVICIOS -->
+
+
+  <!-- ============================================================
+       PROYECTOS
+  ============================================================ -->
+  <section id="proyectos" class="section-padded" aria-labelledby="proyectos-title">
+    <div class="container">
+
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">03. My Work</span>
+        <h2 id="proyectos-title" class="section-title">Proyectos destacados</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Proyecto 1: ERP Gestión de Clientes (actual) -->
+        <article class="project-card project-card--featured" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-card__badge">En desarrollo</div>
+          <div class="project-card__header">
+            <div class="project-icon">
+              <i class="fa-solid fa-users-gear" aria-hidden="true"></i>
+            </div>
+            <div class="project-links">
+              <a href="#" aria-label="Ver código en GitHub" title="GitHub">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+              </a>
+              <a href="#" aria-label="Ver demo en vivo" title="Demo">
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Módulo ERP — Gestión de Clientes</h3>
+          <p class="project-card__desc">
+            Módulo empresarial de administración de clientes dentro de un sistema ERP.
+            Incluye formularios con stepper vertical, validaciones cliente/servidor,
+            DTOs, integración SQL Server y envíos AJAX con Razor Pages.
+          </p>
+          <div class="project-tags">
+            <span>.NET 10</span><span>Razor Pages</span><span>Bootstrap</span>
+            <span>SQL Server</span><span>AJAX</span><span>MVC</span>
+          </div>
+        </article>
+
+        <!-- Proyecto 2: Sistema Ventas -->
+        <article class="project-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="project-card__header">
+            <div class="project-icon">
+              <i class="fa-solid fa-cash-register" aria-hidden="true"></i>
+            </div>
+            <div class="project-links">
+              <a href="#" aria-label="Ver código en GitHub" title="GitHub">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+              </a>
+              <a href="#" aria-label="Ver demo en vivo" title="Demo">
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Sistema de Ventas</h3>
+          <p class="project-card__desc">
+            Aplicación de punto de venta desarrollada en .NET con gestión de inventario,
+            facturación, reportes y control de usuarios por roles.
+          </p>
+          <div class="project-tags">
+            <span>.NET</span><span>C#</span><span>SQL Server</span><span>WinForms</span>
+          </div>
+        </article>
+
+        <!-- Proyecto 3: Gestión de Empleados -->
+        <article class="project-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-card__header">
+            <div class="project-icon">
+              <i class="fa-solid fa-id-card-clip" aria-hidden="true"></i>
+            </div>
+            <div class="project-links">
+              <a href="#" aria-label="Ver código en GitHub" title="GitHub">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+              </a>
+              <a href="#" aria-label="Ver demo en vivo" title="Demo">
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Sistema de Gestión de Empleados</h3>
+          <p class="project-card__desc">
+            Sistema CRUD completo en PHP con Laravel para administración de personal.
+            Control de asistencias, nómina básica, roles y generación de reportes PDF.
+          </p>
+          <div class="project-tags">
+            <span>PHP</span><span>Laravel</span><span>MySQL</span><span>Bootstrap</span>
+          </div>
+        </article>
+
+        <!-- Proyecto 4: Carta Web Animada -->
+        <article class="project-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="project-card__header">
+            <div class="project-icon">
+              <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+            </div>
+            <div class="project-links">
+              <a href="#" aria-label="Ver código en GitHub" title="GitHub">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+              </a>
+              <a href="#" aria-label="Ver demo en vivo" title="Demo">
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Carta Web Interactiva Animada</h3>
+          <p class="project-card__desc">
+            Experiencia web inmersiva con animaciones CSS avanzadas, efectos de partículas,
+            scroll storytelling y microinteracciones para una presentación visual impactante.
+          </p>
+          <div class="project-tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>GSAP</span>
+          </div>
+        </article>
+
+      </div><!-- /projects-grid -->
+    </div>
+  </section><!-- /PROYECTOS -->
+
+  <!-- ============================================================
+       TESTIMONIOS
+  ============================================================ -->
+  <section id="testimonios" class="section-padded section-dark" aria-labelledby="testimonios-title">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">03b. Voices</span>
+        <h2 id="testimonios-title" class="section-title">Testimonios</h2>
+      </div>
+
+      <div class="testimonials" data-aos="fade-up" data-aos-delay="150">
+        <div class="testimonials-wrap">
+          <button class="test-prev" aria-label="Anterior">‹</button>
+          <div class="test-slider" aria-live="polite">
+            <blockquote class="test-item">
+              <p>"Excelente trabajo en nuestro módulo ERP: claro, ordenado y entregado a tiempo."</p>
+              <cite>— Empresa X · Director de TI</cite>
+            </blockquote>
+            <blockquote class="test-item">
+              <p>"Hugo integró IA en nuestro flujo; el resultado mejoró la eficiencia del equipo."</p>
+              <cite>— Cliente Y · CTO</cite>
+            </blockquote>
+            <blockquote class="test-item">
+              <p>"Comunicación impecable y código fácil de mantener. Muy recomendable."</p>
+              <cite>— Mariana R. · Product Manager</cite>
+            </blockquote>
+          </div>
+          <button class="test-next" aria-label="Siguiente">›</button>
+        </div>
+      </div>
+
+    </div>
+  </section><!-- /TESTIMONIOS -->
+
+  <!-- ============================================================
+       CALL TO ACTION
+  ============================================================ -->
+  <section id="cta" class="section-padded cta-section" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-inner" data-aos="zoom-in">
+        <div>
+          <h2 id="cta-title">¿Listo para empezar un proyecto?</h2>
+          <p>Contáctame para una charla rápida: defino alcance, costos y tiempos.</p>
+        </div>
+        <div>
+          <a href="#contacto" class="btn btn-primary-custom">Hablemos</a>
+        </div>
+      </div>
+    </div>
+  </section><!-- /CTA -->
+
+
+  <!-- ============================================================
+       FORMACIÓN / EXPERIENCIA
+  ============================================================ -->
+  <section id="formacion" class="section-padded section-dark" aria-labelledby="formacion-title">
+    <div class="container">
+
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">04. Journey</span>
+        <h2 id="formacion-title" class="section-title">Formación & Experiencia</h2>
+      </div>
+
+      <div class="timeline-wrapper">
+
+        <!-- Item 1 -->
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="100">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">
+              <i class="fa-solid fa-calendar-days me-1" aria-hidden="true"></i>
+              2024 – Presente
+            </span>
+            <h3 class="timeline-title">Módulo ERP — Desarrollo Activo</h3>
+            <p class="timeline-subtitle">Proyecto profesional · ASP.NET Core / Razor Pages</p>
+            <p>Desarrollo de un sistema administrativo tipo ERP con módulo de gestión de
+               clientes, formularios dinámicos con stepper, validaciones multicapa,
+               DTOs y patrones MVC/PQRS.</p>
+            <div class="timeline-tags">
+              <span>.NET 10</span><span>C#</span><span>SQL Server</span><span>Bootstrap</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="150">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">
+              <i class="fa-solid fa-calendar-days me-1" aria-hidden="true"></i>
+              Mayo – Junio 2025
+            </span>
+            <h3 class="timeline-title">Bootcamp Ecosistema LLaMA para IA</h3>
+            <p class="timeline-subtitle">INFOTEC · CENTRO · Modalidad e-learning · 14 horas</p>
+            <p>Certificación en desarrollo de aplicaciones con modelos de lenguaje LLaMA.
+               Exploración del ecosistema open-source de IA, integración de modelos y
+               construcción de pipelines inteligentes.</p>
+            <div class="timeline-tags">
+              <span>LLaMA</span><span>Python</span><span>IA Generativa</span><span>LLMs</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="200">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">
+              <i class="fa-solid fa-calendar-days me-1" aria-hidden="true"></i>
+              2023 – 2024
+            </span>
+            <h3 class="timeline-title">Proyectos con PHP / Laravel & .NET</h3>
+            <p class="timeline-subtitle">Proyectos académicos y personales</p>
+            <p>Desarrollo del sistema de gestión de empleados en Laravel y el sistema de
+               ventas en .NET, profundizando en arquitecturas MVC, bases de datos
+               relacionales y buenas prácticas de desarrollo.</p>
+            <div class="timeline-tags">
+              <span>Laravel</span><span>PHP</span><span>.NET</span><span>MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="250">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">
+              <i class="fa-solid fa-calendar-days me-1" aria-hidden="true"></i>
+              2022 – Presente
+            </span>
+            <h3 class="timeline-title">Ingeniería en Sistemas / Programación</h3>
+            <p class="timeline-subtitle">Formación universitaria · Puebla, México</p>
+            <p>Estudios de programación con enfoque en desarrollo de software, estructuras
+               de datos, bases de datos, redes y arquitecturas de sistemas empresariales.</p>
+            <div class="timeline-tags">
+              <span>Java</span><span>Python</span><span>Algoritmos</span><span>BD Relacionales</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /timeline-wrapper -->
+    </div>
+  </section><!-- /FORMACIÓN -->
+
+
+  <!-- ============================================================
+       CERTIFICACIONES
+  ============================================================ -->
+  <section id="certificaciones" class="section-padded" aria-labelledby="cert-title">
+    <div class="container">
+
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">05. Credentials</span>
+        <h2 id="cert-title" class="section-title">Certificaciones</h2>
+      </div>
+
+      <div class="certs-grid">
+
+        <!-- Cert 1: INFOTEC / LLaMA -->
+        <div class="cert-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="cert-card__icon cert-card__icon--ai">
+            <i class="fa-solid fa-brain" aria-hidden="true"></i>
+          </div>
+          <div class="cert-card__body">
+            <span class="cert-issuer">INFOTEC · CENTRO</span>
+            <h3 class="cert-title">Bootcamp Ecosistema LLaMA para IA</h3>
+            <span class="cert-date">
+              <i class="fa-regular fa-calendar me-1" aria-hidden="true"></i>
+              Junio 2025 · 14 horas
+            </span>
+            <p class="cert-desc">
+              Acreditado por INFOTEC y CENTRO — Desarrollo de IA con el ecosistema
+              LLaMA en modalidad e-learning síncrona y asíncrona.
+            </p>
+          </div>
+          <div class="cert-card__footer">
+            <span class="cert-badge">
+              <i class="fa-solid fa-certificate me-1" aria-hidden="true"></i>Verificado
+            </span>
+          </div>
+        </div>
+
+        <!-- Cert 2: freeCodeCamp C# -->
+        <div class="cert-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="cert-card__icon cert-card__icon--ms">
+            <i class="fa-brands fa-microsoft" aria-hidden="true"></i>
+          </div>
+          <div class="cert-card__body">
+            <span class="cert-issuer">freeCodeCamp · Microsoft</span>
+            <h3 class="cert-title">Foundational C# with Microsoft</h3>
+            <span class="cert-date">
+              <i class="fa-regular fa-calendar me-1" aria-hidden="true"></i>
+              Enero 2026
+            </span>
+            <p class="cert-desc">
+              Certificación oficial de C# en colaboración con Microsoft.
+              ID: fcc-0e5ad3fd-edc6-4496-9dc8-de63ab8ae05d
+            </p>
+          </div>
+          <div class="cert-card__footer">
+            <a href="https://www.freecodecamp.org/certification/" target="_blank" rel="noopener noreferrer"
+               class="cert-link" aria-label="Ver credencial de C# con Microsoft">
+              Mostrar credencial <i class="fa-solid fa-arrow-up-right-from-square ms-1" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Cert 3: Platzi HTML & CSS -->
+        <div class="cert-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="cert-card__icon cert-card__icon--platzi">
+            <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+          </div>
+          <div class="cert-card__body">
+            <span class="cert-issuer">Platzi</span>
+            <h3 class="cert-title">Curso Práctico de HTML y CSS</h3>
+            <span class="cert-date">
+              <i class="fa-regular fa-calendar me-1" aria-hidden="true"></i>
+              Enero 2026
+            </span>
+            <p class="cert-desc">
+              Diseño y maquetación web avanzada con HTML5 semántico y CSS3 moderno.
+              ID: 45ada617-06e3-4e28-8192-08be0e3ad9f5
+            </p>
+          </div>
+          <div class="cert-card__footer">
+            <a href="https://platzi.com/p/" target="_blank" rel="noopener noreferrer"
+               class="cert-link" aria-label="Ver credencial de HTML y CSS en Platzi">
+              Mostrar credencial <i class="fa-solid fa-arrow-up-right-from-square ms-1" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+      </div><!-- /certs-grid -->
+    </div>
+  </section><!-- /CERTIFICACIONES -->
+
+
+  <!-- ============================================================
+       CONTACTO
+  ============================================================ -->
+  <section id="contacto" class="section-padded section-dark" aria-labelledby="contacto-title">
+    <div class="container">
+
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">06. Let's Talk</span>
+        <h2 id="contacto-title" class="section-title">Contacto</h2>
+      </div>
+
+      <div class="contact-layout">
+
+        <!-- Info contacto -->
+        <div class="contact-info" data-aos="fade-right" data-aos-delay="100">
+          <p class="contact-intro">
+            ¿Tienes un proyecto, una oferta de trabajo o simplemente quieres hablar
+            de tecnología? Estoy a un mensaje de distancia.
+          </p>
+
+          <div class="contact-items">
+            <a href="mailto:hugo@email.com" class="contact-item" aria-label="Enviar email">
+              <div class="contact-item__icon">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              </div>
+              <div>
+                <span class="contact-item__label">Email</span>
+                <span class="contact-item__value">hugo@email.com</span>
+              </div>
+            </a>
+
+            <a href="https://www.linkedin.com/in/hugo-montero-bravo"
+               target="_blank" rel="noopener noreferrer"
+               class="contact-item" aria-label="LinkedIn de Hugo Montero">
+              <div class="contact-item__icon">
+                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+              </div>
+              <div>
+                <span class="contact-item__label">LinkedIn</span>
+                <span class="contact-item__value">Hugo Montero Bravo</span>
+              </div>
+            </a>
+
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer"
+               class="contact-item" aria-label="GitHub de Hugo Montero">
+              <div class="contact-item__icon">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+              </div>
+              <div>
+                <span class="contact-item__label">GitHub</span>
+                <span class="contact-item__value">github.com/hugomontero</span>
+              </div>
+            </a>
+
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              </div>
+              <div>
+                <span class="contact-item__label">Ubicación</span>
+                <span class="contact-item__value">Puebla, México</span>
+              </div>
+            </div>
+          </div>
+        </div><!-- /contact-info -->
+
+        <!-- Formulario -->
+        <form id="contactForm" class="contact-form" novalidate
+              data-aos="fade-left" data-aos-delay="200"
+              aria-label="Formulario de contacto">
+
+          <div class="form-row">
+            <div class="form-group-custom">
+              <label for="contactName" class="form-label-custom">Nombre</label>
+              <input type="text" id="contactName" name="name"
+                     class="form-input-custom" placeholder="Tu nombre completo"
+                     required minlength="2"
+                     aria-required="true"
+                     aria-describedby="nameError" />
+              <span class="form-error" id="nameError" role="alert"></span>
+            </div>
+            <div class="form-group-custom">
+              <label for="contactEmail" class="form-label-custom">Correo electrónico</label>
+              <input type="email" id="contactEmail" name="email"
+                     class="form-input-custom" placeholder="tu@email.com"
+                     required
+                     aria-required="true"
+                     aria-describedby="emailError" />
+              <span class="form-error" id="emailError" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="form-group-custom">
+            <label for="contactSubject" class="form-label-custom">Asunto</label>
+            <input type="text" id="contactSubject" name="subject"
+                   class="form-input-custom" placeholder="¿En qué puedo ayudarte?"
+                   required minlength="3"
+                   aria-required="true"
+                   aria-describedby="subjectError" />
+            <span class="form-error" id="subjectError" role="alert"></span>
+          </div>
+
+          <div class="form-group-custom">
+            <label for="contactMessage" class="form-label-custom">Mensaje</label>
+            <textarea id="contactMessage" name="message"
+                      class="form-input-custom form-textarea" rows="5"
+                      placeholder="Cuéntame sobre tu proyecto o propuesta..."
+                      required minlength="10"
+                      aria-required="true"
+                      aria-describedby="messageError"></textarea>
+            <span class="form-error" id="messageError" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary-custom btn-submit">
+            <span class="btn-text">
+              <i class="fa-solid fa-paper-plane me-2" aria-hidden="true"></i>
+              Enviar mensaje
+            </span>
+            <span class="btn-loading d-none">
+              <span class="spinner" aria-hidden="true"></span>
+              Enviando...
+            </span>
+          </button>
+
+          <!-- Feedback message -->
+          <div id="formFeedback" class="form-feedback d-none" role="status" aria-live="polite"></div>
+
+        </form><!-- /contactForm -->
+
+      </div><!-- /contact-layout -->
+    </div>
+  </section><!-- /CONTACTO -->
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <span class="logo-bracket">&lt;</span>HM<span class="logo-bracket">/&gt;</span>
+          <p>Hugo Montero Bravo — Desarrollador de software apasionado por la tecnología,
+             la IA y el diseño web moderno.</p>
+          <div class="footer-social" aria-label="Redes sociales">
+            <a href="https://www.linkedin.com/in/hugo-montero-bravo" target="_blank" rel="noopener noreferrer"
+               aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer"
+               aria-label="GitHub">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+            </a>
+            <a href="mailto:monterobravoh@gmail.com" aria-label="Email">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Navegación del footer">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#formacion">Formación</a></li>
+            <li><a href="#certificaciones">Certificaciones</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-tech">
+          <h4>Stack principal</h4>
+          <ul>
+            <li><i class="fa-solid fa-gem me-2" aria-hidden="true"></i>.NET 10 / C#</li>
+            <li><i class="fa-brands fa-java me-2" aria-hidden="true"></i>Java</li>
+            <li><i class="fa-brands fa-python me-2" aria-hidden="true"></i>Python</li>
+            <li><i class="fa-brands fa-php me-2" aria-hidden="true"></i>Laravel / PHP</li>
+            <li><i class="fa-brands fa-js me-2" aria-hidden="true"></i>JavaScript ES6+</li>
+          </ul>
+        </div>
+
+      </div><!-- /footer-grid -->
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Hugo Montero Bravo. Diseñado y desarrollado con
+          <i class="fa-solid fa-heart" aria-hidden="true"></i> y mucho café.</p>
+        <p class="footer-built">
+          Construido con HTML5 · CSS3 · JS · Bootstrap 5
+        </p>
+      </div>
+
+    </div>
+  </footer><!-- /FOOTER -->
+
+
+  <!-- ============================================================
+       BOTÓN VOLVER ARRIBA
+  ============================================================ -->
+  <button id="backToTop" class="back-to-top" aria-label="Volver al inicio de la página" title="Volver arriba">
+    <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+
+  <!-- ============================================================
+       SCRIPTS
+  ============================================================ -->
+  <!-- Bootstrap 5 Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+
+  <!-- (custom cursor removed) -->
+
+</body>
+</html>
